@@ -67,3 +67,11 @@ ul {
 .css {
     background-color:blue;
 }
+
+ul > p {
+    color:chartreuse;
+}
+
+a[target="_blank"] {
+    color:chocolate;
+}
