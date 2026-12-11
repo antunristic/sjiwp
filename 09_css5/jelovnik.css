@@ -1,0 +1,53 @@
+body {
+    background-color: #f1ede4;
+    color: #333333;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.5;
+    margin: 0;
+}
+
+header {
+    background-color: #6a994e;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin: 5px 0 0;
+}
+
+article {
+    background-color: white;
+    border: 1px solid #d9d4c7;
+    border-radius: 10px;
+    padding: 15px 25px;
+    margin-bottom: 20px;
+    border-left: 6px solid #a7c957
+}
+
+article h2 {
+    color: #386641;
+}
+
+.cijena {
+    background-color: #bc4749;
+    color: white;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    color: #777777;
+    font-size: 14px;
+}
+
+main {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
