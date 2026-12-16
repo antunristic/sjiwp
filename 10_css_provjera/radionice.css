@@ -105,3 +105,12 @@ footer a {
     color: #2a9d8f;
 }
 
+article h3 {
+    color: #e76f51;
+    margin-bottom: 10px;
+}
+
+section > p {
+    border-left: 4px solid #2a9d8f;
+    padding-left: 12px;
+}
