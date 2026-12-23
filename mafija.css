@@ -4,14 +4,14 @@
     background: lightgreen;
 }
 
-#antun > .zid {
+#antun  .zid {
     background-color: blue;
 }
 
-#antun > .krov {
+#antun  .krov {
     background-color: blueviolet;
 }
 
-#antun .prozor {
+#antun .krov {
     background: yellow;
 }
